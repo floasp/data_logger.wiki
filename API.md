@@ -3,6 +3,9 @@ The API is the connection between the Sensors and the Database. It's written in 
 
 To use the API with your Database, the servername, username, password and database name have to be set in the PHP files separately. This is likely to be changed to one setup file later.
 
+# Usage
+To use the API the PHP files have to be loaded onto a webserver with PHP installed.
+
 # Call Functions
 * [addDataType](https://github.com/floasp/data_logger/wiki/API#adddatatype)
 * [dbTest](https://github.com/floasp/data_logger/wiki/API#dbtest)
