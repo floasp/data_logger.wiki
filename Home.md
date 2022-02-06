@@ -5,7 +5,7 @@ This wiki aims to explain how to use the datalogger.
 # About
 This project is developed as a hobby and for personal projects and is therefore probably not bug-free and also not the most optimal solution for it's use case. I chose to write it for education and interest in statistics and data visualization.
 
-The datalogger is split into 3 different parts:
+The data_logger is split into 3 different parts:
 * API - to communnicate between sensors and the database via HTTP, written in PHP
 * Interface - to display the data in a variety of visualization options, written in JavaScript with P5.js
 * SQL Database - to store the logged data for different sensors
