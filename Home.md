@@ -11,4 +11,4 @@ The data_logger is split into 3 different parts:
 * [SQL Database](https://github.com/floasp/data_logger/wiki/SQL-Database) - to store the logged data for different sensors
 
 # Setup
-Usage and Setup is explained on the Getting Started page.
+Usage and Setup is explained on the [Getting Started](https://github.com/floasp/data_logger/wiki/Getting-Started) page.
