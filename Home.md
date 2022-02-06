@@ -7,8 +7,8 @@ This project is developed as a hobby and for personal projects and is therefore 
 
 The data_logger is split into 3 different parts:
 * [API](https://github.com/floasp/data_logger/wiki/API) - to communnicate between sensors and the database via HTTP, written in PHP
-* Interface - to display the data in a variety of visualization options, written in JavaScript with P5.js
-* SQL Database - to store the logged data for different sensors
+* [Interface](https://github.com/floasp/data_logger/wiki/Interface) - to display the data in a variety of visualization options, written in JavaScript with P5.js
+* [SQL Database](https://github.com/floasp/data_logger/wiki/SQL-Database) - to store the logged data for different sensors
 
 # Setup
 Usage and Setup is explained on the Getting Started page.
