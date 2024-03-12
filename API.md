@@ -18,6 +18,7 @@ The base dbsecrets file should look like this:
 ```
 
 # Call Functions
+All of these functions shoudl support GET and POST requests. Below are examples of GET requests.
 * [addDataType](https://github.com/floasp/data_logger/wiki/API#adddatatype)
 * [dbTest](https://github.com/floasp/data_logger/wiki/API#dbtest)
 * [getDataTypes](https://github.com/floasp/data_logger/wiki/API#getdatatypes)
