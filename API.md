@@ -6,6 +6,17 @@ To use the API with your Database, the servername, username, password and databa
 # Usage
 To use the API the PHP files have to be loaded onto a webserver with PHP installed.
 
+Another file called 'dbsecrets.php' has to be created in the same folder containing the database login credentials.
+The base dbsecrets file should look like this:
+```
+<?php
+    $servername = "<server ip>";
+    $username = "<db username>";
+    $password = "<db password>";
+    $dbname = "<db name>";
+?>
+```
+
 # Call Functions
 * [addDataType](https://github.com/floasp/data_logger/wiki/API#adddatatype)
 * [dbTest](https://github.com/floasp/data_logger/wiki/API#dbtest)
